@@ -816,7 +816,7 @@
 				)
 			)
 		)
-		(symbol "SDRP:SN74CBT3253"
+		(symbol "SDRP:SN74CBT3253C"
 			(pin_names (offset 1.016))
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -825,7 +825,7 @@
 				(at -10.16 15.24 0)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Value" "SN74CBT3253"
+			(property "Value" "SN74CBT3253C"
 				(at -10.16 -15.24 0)
 				(effects (font (size 1.27 1.27)))
 			)
@@ -837,7 +837,7 @@
 				(at 0 0 0)
 				(effects (font (size 1.27 1.27)) (hide yes))
 			)
-			(symbol "SN74CBT3253_0_1"
+			(symbol "SN74CBT3253C_0_1"
 				(rectangle
 					(start -10.16 13.97)
 					(end 10.16 -13.97)
@@ -845,7 +845,7 @@
 					(fill (type background))
 				)
 			)
-			(symbol "SN74CBT3253_1_1"
+			(symbol "SN74CBT3253C_1_1"
 				(pin passive line
 					(at -15.24 11.43 0)
 					(length 5.08)
@@ -1414,11 +1414,19 @@
 			(at 33.02 54.61 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm"
 			(at 46.99 45.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 46.99 45.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "pSemi"
+			(at 46.99 45.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "PE42520C-Z"
 			(at 46.99 45.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1557,6 +1565,14 @@
 			(at 81.28 52.07 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 81.28 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 81.28 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "f1acf832-943d-5f2f-9809-67630c3d9258")
 		)
@@ -1604,6 +1620,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 92.71 49.53 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 92.71 49.53 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
 			(at 92.71 49.53 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1661,6 +1685,14 @@
 			(at 110.49 49.53 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 110.49 49.53 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
+			(at 110.49 49.53 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "4b8caa0f-8731-54f1-848f-980309ac76fb")
 		)
@@ -1703,7 +1735,7 @@
 			(at 135.89 35.56 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "350R"
+		(property "Value" "348R"
 			(at 135.89 63.5 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -1712,6 +1744,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 133.35 49.53 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Yageo"
+			(at 133.35 49.53 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0402FR-07348RL"
 			(at 133.35 49.53 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1755,11 +1795,19 @@
 			(at 153.67 54.61 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
 			(at 167.64 45.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 167.64 45.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 167.64 45.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "LTC6433BIUF-15#PBF"
 			(at 167.64 45.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1916,6 +1964,14 @@
 			(at 201.93 52.07 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 201.93 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
+			(at 201.93 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "56f32f9b-ad87-5551-ac79-395cb0fa386b")
 		)
@@ -1967,6 +2023,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 214.63 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 214.63 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
 			(at 214.63 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2025,6 +2089,14 @@
 			(at 231.14 52.07 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 231.14 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "LPS5030-474MRC"
+			(at 231.14 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "8c1d4fcd-3063-5843-b81f-f17d484ebed5")
 		)
@@ -2068,7 +2140,7 @@
 			(at 256.54 35.56 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "250R"
+		(property "Value" "249R"
 			(at 256.54 66.04 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -2077,6 +2149,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 254 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Yageo"
+			(at 254 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0402FR-07249RL"
 			(at 254 52.07 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2126,6 +2206,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 266.7 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 266.7 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-241XJRC"
 			(at 266.7 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2183,6 +2271,14 @@
 			(at 280.67 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Yageo"
+			(at 280.67 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0402FR-07280RL"
+			(at 280.67 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "33dbecb3-c242-5ac2-9900-7a3e1d94ec75")
 		)
@@ -2228,6 +2324,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 292.1 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 292.1 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
 			(at 292.1 52.07 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2285,6 +2389,14 @@
 			(at 309.88 52.07 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 309.88 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C102K5RACTU"
+			(at 309.88 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "21dd6ac8-d927-57b5-bfc7-13809a480f59")
 		)
@@ -2335,6 +2447,14 @@
 			(at 322.58 52.07 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 322.58 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
+			(at 322.58 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "861d9ecc-b569-5fbb-ba61-9b1b59b48104")
 		)
@@ -2377,11 +2497,19 @@
 			(at 336.55 64.77 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 334.01 52.07 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 334.01 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 334.01 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C106K4PACTU"
 			(at 334.01 52.07 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2427,11 +2555,19 @@
 			(at 355.6 54.61 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm"
 			(at 369.57 45.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 369.57 45.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "pSemi"
+			(at 369.57 45.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "PE42520C-Z"
 			(at 369.57 45.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2569,6 +2705,14 @@
 			(at 403.86 52.07 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 403.86 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 403.86 52.07 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "7ceef5d6-9b47-5255-931e-bd57df0524d9")
 		)
@@ -2617,11 +2761,19 @@
 			(at 29.21 114.3 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm"
 			(at 43.18 105.41 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 43.18 105.41 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "pSemi"
+			(at 43.18 105.41 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "PE42520C-Z"
 			(at 43.18 105.41 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2759,6 +2911,14 @@
 			(at 77.47 110.49 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 77.47 110.49 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 77.47 110.49 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "a45855bf-01b5-5363-b914-40af06105bb2")
 		)
@@ -2801,11 +2961,19 @@
 			(at 101.6 114.3 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm"
 			(at 115.57 105.41 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 115.57 105.41 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "pSemi"
+			(at 115.57 105.41 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "PE42520C-Z"
 			(at 115.57 105.41 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2944,6 +3112,14 @@
 			(at 149.86 110.49 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 149.86 110.49 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 149.86 110.49 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "8b6c947d-71f8-52ba-8ea4-7e5f1b66b3d3")
 		)
@@ -3000,6 +3176,14 @@
 			(at 21.59 166.37 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Yageo"
+			(at 21.59 166.37 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0402FR-073K9L"
+			(at 21.59 166.37 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "d49ad9f7-9f5c-5cc1-bb9a-e8d3b8dcaf56")
 		)
@@ -3046,6 +3230,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 33.02 165.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Yageo"
+			(at 33.02 165.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0402FR-071KL"
 			(at 33.02 165.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3098,6 +3290,14 @@
 			(at 44.45 165.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 44.45 165.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 44.45 165.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "32acd673-e847-5170-a269-6a8c47263677")
 		)
@@ -3147,6 +3347,14 @@
 			(at 57.15 165.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 57.15 165.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
+			(at 57.15 165.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "e9c98529-c4e1-5be3-abea-836b3d03eae0")
 		)
@@ -3188,11 +3396,19 @@
 			(at 71.12 177.8 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 68.58 165.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 68.58 165.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 68.58 165.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C106K4PACTU"
 			(at 68.58 165.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3251,6 +3467,14 @@
 			(at 21.59 219.71 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
+			(at 21.59 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "bed3f3b3-0e6e-5a4a-a8b0-5e380b144392")
 		)
@@ -3302,6 +3526,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 41.91 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 41.91 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "ADT4-6T+"
 			(at 41.91 215.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3359,7 +3591,7 @@
 		(uuid "5d123118-229f-57bc-aa3a-f13bcef4315e")
 	)
 	(symbol
-		(lib_id "SDRP:SN74CBT3253")
+		(lib_id "SDRP:SN74CBT3253C")
 		(at 92.71 222.25 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3371,7 +3603,7 @@
 			(at 80.01 205.74 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "SN74CBT3253"
+		(property "Value" "SN74CBT3253C"
 			(at 80.01 237.49 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -3380,6 +3612,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 92.71 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 92.71 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "SN74CBT3253CPWR"
 			(at 92.71 222.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3553,6 +3793,14 @@
 			(at 124.46 222.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 124.46 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 124.46 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "5b32bc3c-739d-5b70-86df-32ad5519559b")
 		)
@@ -3600,6 +3848,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 135.89 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 135.89 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C183J5GACTU"
 			(at 135.89 219.71 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3658,6 +3914,14 @@
 			(at 147.32 219.71 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 147.32 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C183J5GACTU"
+			(at 147.32 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "bb1474d5-8897-5f6f-a31f-f52ca5677090")
 		)
@@ -3710,6 +3974,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 160.02 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 160.02 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C183J5GACTU"
 			(at 160.02 219.71 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3768,6 +4040,14 @@
 			(at 171.45 219.71 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 171.45 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C183J5GACTU"
+			(at 171.45 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "31420175-2833-5274-b240-75063b307edd")
 		)
@@ -3820,6 +4100,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 184.15 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 184.15 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C182J5GACTU"
 			(at 184.15 219.71 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3878,6 +4166,14 @@
 			(at 195.58 219.71 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 195.58 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C182J5GACTU"
+			(at 195.58 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "91069d87-1153-5207-ab17-511c7a614a80")
 		)
@@ -3930,6 +4226,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 208.28 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 208.28 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C182J5GACTU"
 			(at 208.28 219.71 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3988,6 +4292,14 @@
 			(at 219.71 219.71 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 219.71 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C182J5GACTU"
+			(at 219.71 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "2a87e353-b871-55dc-b942-8dd3c822e915")
 		)
@@ -4040,6 +4352,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 240.03 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 240.03 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "ADT4-6T+"
 			(at 240.03 215.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4121,6 +4441,14 @@
 			(at 264.16 219.71 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 264.16 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
+			(at 264.16 219.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "e4dd7d14-5aa2-5cbe-9b96-855e66459fe7")
 		)
@@ -4181,6 +4509,14 @@
 			(at 21.59 281.94 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Yageo"
+			(at 21.59 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0402FR-07100RL"
+			(at 21.59 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "3510ea96-700f-5919-a8f9-87bf5d1ff740")
 		)
@@ -4227,6 +4563,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 33.02 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Yageo"
+			(at 33.02 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0402FR-0768RL"
 			(at 33.02 281.94 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4284,6 +4628,14 @@
 			(at 46.99 281.94 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Yageo"
+			(at 46.99 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0402FR-07100RL"
+			(at 46.99 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "72375c8b-9008-5713-a1bc-f2e2d9230570")
 		)
@@ -4330,6 +4682,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 58.42 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 58.42 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
 			(at 58.42 281.94 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4387,6 +4747,14 @@
 			(at 77.47 280.67 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 77.47 280.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
+			(at 77.47 280.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "16d19905-8217-5503-b0a8-e27c58592e0d")
 		)
@@ -4429,7 +4797,7 @@
 			(at 102.87 266.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "350R"
+		(property "Value" "348R"
 			(at 102.87 294.64 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -4438,6 +4806,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 100.33 280.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Yageo"
+			(at 100.33 280.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0402FR-07348RL"
 			(at 100.33 280.67 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4481,11 +4857,19 @@
 			(at 119.38 285.75 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
 			(at 133.35 276.86 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 133.35 276.86 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 133.35 276.86 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "LTC6433BIUF-15#PBF"
 			(at 133.35 276.86 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4642,6 +5026,14 @@
 			(at 167.64 283.21 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 167.64 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
+			(at 167.64 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "adf17c8e-c688-566c-8156-7d4f63a2fe5b")
 		)
@@ -4693,6 +5085,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 180.34 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 180.34 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
 			(at 180.34 281.94 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4751,6 +5151,14 @@
 			(at 198.12 283.21 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 198.12 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "LPS5030-474MRC"
+			(at 198.12 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "841d060c-c890-54ac-8c11-d7d34639e2f4")
 		)
@@ -4794,7 +5202,7 @@
 			(at 223.52 266.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "250R"
+		(property "Value" "249R"
 			(at 223.52 297.18 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -4803,6 +5211,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 220.98 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Yageo"
+			(at 220.98 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0402FR-07249RL"
 			(at 220.98 283.21 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4852,6 +5268,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 232.41 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 232.41 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-241XJRC"
 			(at 232.41 281.94 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4909,6 +5333,14 @@
 			(at 246.38 281.94 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Yageo"
+			(at 246.38 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0402FR-07280RL"
+			(at 246.38 281.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "e7e2def5-0e19-5460-8ca1-2319c552a11f")
 		)
@@ -4954,6 +5386,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 257.81 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 257.81 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
 			(at 257.81 283.21 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5011,6 +5451,14 @@
 			(at 276.86 283.21 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 276.86 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C102K5RACTU"
+			(at 276.86 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "aa6b4f2d-6d0f-5d45-9a9d-41bf9ce35745")
 		)
@@ -5061,6 +5509,14 @@
 			(at 288.29 283.21 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 288.29 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
+			(at 288.29 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "e2460b87-3d55-5fab-8f3c-3e6a1afb9d5a")
 		)
@@ -5103,11 +5559,19 @@
 			(at 303.53 295.91 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 300.99 283.21 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 300.99 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 300.99 283.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C106K4PACTU"
 			(at 300.99 283.21 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5167,6 +5631,14 @@
 			(at 21.59 341.63 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 341.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
+			(at 21.59 341.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "1ebae221-ada5-5d5b-bf58-ea6d245b1729")
 		)
@@ -5218,6 +5690,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 41.91 336.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 41.91 336.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "ADT4-6T+"
 			(at 41.91 336.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5275,7 +5755,7 @@
 		(uuid "aa49741c-37bc-545e-bbea-ec23ff699a6b")
 	)
 	(symbol
-		(lib_id "SDRP:SN74CBT3253")
+		(lib_id "SDRP:SN74CBT3253C")
 		(at 92.71 342.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5287,7 +5767,7 @@
 			(at 80.01 326.39 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "SN74CBT3253"
+		(property "Value" "SN74CBT3253C"
 			(at 80.01 358.14 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -5296,6 +5776,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 92.71 342.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 92.71 342.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "SN74CBT3253CPWR"
 			(at 92.71 342.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5469,6 +5957,14 @@
 			(at 124.46 342.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 124.46 342.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 124.46 342.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "c3d17e80-086b-5994-81d3-67fd9bfa6f0e")
 		)
@@ -5516,6 +6012,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 135.89 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 135.89 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C183J5GACTU"
 			(at 135.89 340.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5574,6 +6078,14 @@
 			(at 147.32 340.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 147.32 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C183J5GACTU"
+			(at 147.32 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "8cfa2596-2122-502c-8c5a-3347fa2b1f94")
 		)
@@ -5626,6 +6138,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 160.02 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 160.02 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C183J5GACTU"
 			(at 160.02 340.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5684,6 +6204,14 @@
 			(at 171.45 340.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 171.45 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C183J5GACTU"
+			(at 171.45 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "bba946ae-d523-54bd-8790-99df10510bda")
 		)
@@ -5736,6 +6264,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 184.15 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 184.15 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C182J5GACTU"
 			(at 184.15 340.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5794,6 +6330,14 @@
 			(at 195.58 340.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 195.58 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C182J5GACTU"
+			(at 195.58 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "ef067a79-39c9-5c27-9f6d-73a2e4c613d4")
 		)
@@ -5846,6 +6390,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 208.28 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 208.28 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C182J5GACTU"
 			(at 208.28 340.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5904,6 +6456,14 @@
 			(at 219.71 340.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 219.71 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C182J5GACTU"
+			(at 219.71 340.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "eec905ac-2a81-512c-9822-f086f82c635f")
 		)
@@ -5956,6 +6516,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 240.03 336.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 240.03 336.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "ADT4-6T+"
 			(at 240.03 336.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6037,6 +6605,14 @@
 			(at 264.16 339.09 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 264.16 339.09 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C105K4RACTU"
+			(at 264.16 339.09 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "b138d72b-4659-5568-9b61-3ce978b878b4")
 		)
@@ -6094,6 +6670,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 46.99 406.4 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 46.99 406.4 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "SN74LVC74APWR"
 			(at 46.99 406.4 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6245,6 +6829,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 78.74 403.86 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 78.74 403.86 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
 			(at 78.74 403.86 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)

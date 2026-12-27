@@ -1163,6 +1163,14 @@
 			(at 30.48 41.91 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Samtec"
+			(at 30.48 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "SMA-J-P-H-ST-EM1"
+			(at 30.48 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "0ee26b9b-3016-5bb7-b299-f18810bd3bf8")
 		)
@@ -1204,11 +1212,19 @@
 			(at 48.26 46.99 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SDRP:GDT_Bourns_2051"
 			(at 57.15 41.91 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 57.15 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Bourns"
+			(at 57.15 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "2051-09-SM-RPLF"
 			(at 57.15 41.91 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1259,11 +1275,19 @@
 			(at 86.36 59.69 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 83.82 49.53 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 83.82 49.53 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Yageo"
+			(at 83.82 49.53 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0805FR-074R7L"
 			(at 83.82 49.53 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1280,7 +1304,7 @@
 	)
 ))
 	)
-	(text "0805, pulse rated"
+	(text "0805"
 		(exclude_from_sim no)
 		(at 83.82 64.77 0)
 		(effects (font (size 1 1) (italic yes)) (justify left bottom))
@@ -1298,7 +1322,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAV99")
-		(at 118.11 41.91 0)
+		(at 107.95 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1306,19 +1330,27 @@
 		(dnp no)
 		(uuid "be45f875-fae1-517e-97a8-296a96aeb104")
 		(property "Reference" "D1"
-			(at 113.03 35.56 0)
+			(at 102.87 35.56 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV99"
-			(at 113.03 53.34 0)
+			(at 102.87 53.34 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 118.11 41.91 0)
+			(at 107.95 41.91 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 118.11 41.91 0)
+			(at 107.95 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 107.95 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "BAV99,215"
+			(at 107.95 41.91 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -1339,30 +1371,30 @@
 	)
 	(text "clamp to +/-0.7 V"
 		(exclude_from_sim no)
-		(at 110.49 58.42 0)
+		(at 100.33 58.42 0)
 		(effects (font (size 1 1) (italic yes)) (justify left bottom))
 		(uuid "b7c7c95a-179f-5e27-a53f-f86db2bd64d3")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 110.49 41.91 180)
+		(at 100.33 41.91 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "47f11eba-7032-5def-98f0-29f23d899e91")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 125.73 41.91 0)
+		(at 115.57 41.91 0)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "1a83f8b2-483e-54da-8876-b76e64a38c3b")
 	)
 	(label "PROT"
-		(at 118.11 46.99 270)
+		(at 107.95 46.99 270)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "16475ee9-0aa1-5e87-af1c-03970b5f3d0d")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 140.97 46.99 0)
+		(at 130.81 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1370,19 +1402,27 @@
 		(dnp no)
 		(uuid "5970ec14-1eaa-5e3b-80d2-871e38270385")
 		(property "Reference" "C1"
-			(at 143.51 35.56 0)
+			(at 133.35 35.56 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "110pF"
-			(at 143.51 59.69 0)
+			(at 133.35 59.69 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 140.97 46.99 0)
+			(at 130.81 46.99 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 140.97 46.99 0)
+			(at 130.81 46.99 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 130.81 46.99 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C111J5GACTU"
+			(at 130.81 46.99 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -1399,19 +1439,19 @@
 ))
 	)
 	(label "PROT"
-		(at 140.97 43.18 90)
+		(at 130.81 43.18 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "27a42096-7350-504e-899f-00b43d5a5167")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 140.97 50.8 270)
+		(at 130.81 50.8 270)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "9bff027c-dfcf-5564-acfe-7249f59e6bd4")
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 153.67 46.99 0)
+		(at 142.24 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1419,19 +1459,27 @@
 		(dnp no)
 		(uuid "60b55b01-72ca-5c87-aac1-42d2e97d692a")
 		(property "Reference" "L1"
-			(at 156.21 35.56 0)
+			(at 144.78 35.56 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "330nH"
-			(at 156.21 58.42 0)
+			(at 144.78 58.42 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 153.67 46.99 0)
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
+			(at 142.24 46.99 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 153.67 46.99 0)
+			(at 142.24 46.99 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 142.24 46.99 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-331XJRC"
+			(at 142.24 46.99 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -1448,18 +1496,18 @@
 ))
 	)
 	(label "PROT"
-		(at 153.67 43.18 90)
+		(at 142.24 43.18 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "ddc29b2c-9dce-5823-904e-6615042b5ae2")
 	)
 	(label "LPF_1"
-		(at 153.67 50.8 270)
+		(at 142.24 50.8 270)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "1b356796-c8c3-53e0-94c9-2df190bff83f")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 165.1 48.26 0)
+		(at 154.94 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1467,19 +1515,27 @@
 		(dnp no)
 		(uuid "062088f2-d357-549e-bd52-5e46ce01b407")
 		(property "Reference" "C2"
-			(at 167.64 35.56 0)
+			(at 157.48 35.56 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "200pF"
-			(at 167.64 60.96 0)
+			(at 157.48 60.96 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 165.1 48.26 0)
+			(at 154.94 48.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 165.1 48.26 0)
+			(at 154.94 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 154.94 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C201J5GACTU"
+			(at 154.94 48.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -1496,19 +1552,19 @@
 ))
 	)
 	(label "LPF_1"
-		(at 165.1 44.45 90)
+		(at 154.94 44.45 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "bf4d73a2-093e-54ca-b012-279bbe8240a4")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 165.1 52.07 270)
+		(at 154.94 52.07 270)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "62d448dc-0b5c-55eb-8d97-4aefd2f19285")
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 177.8 48.26 0)
+		(at 166.37 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1516,19 +1572,27 @@
 		(dnp no)
 		(uuid "9bb65c18-8c07-5edb-9e64-673023b15109")
 		(property "Reference" "L2"
-			(at 180.34 35.56 0)
+			(at 168.91 35.56 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "390nH"
-			(at 180.34 59.69 0)
+			(at 168.91 59.69 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 177.8 48.26 0)
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
+			(at 166.37 48.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 177.8 48.26 0)
+			(at 166.37 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 166.37 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-391XJRC"
+			(at 166.37 48.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -1545,18 +1609,18 @@
 ))
 	)
 	(label "LPF_1"
-		(at 177.8 44.45 90)
+		(at 166.37 44.45 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "246df5a6-fccc-53b3-9a92-2c9972caccdc")
 	)
 	(label "LPF_2"
-		(at 177.8 52.07 270)
+		(at 166.37 52.07 270)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "af17a35e-4175-5192-8097-f7b479b0129f")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 189.23 48.26 0)
+		(at 179.07 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1564,19 +1628,27 @@
 		(dnp no)
 		(uuid "e01ec91d-6dad-50a3-bdba-747c01adfd0d")
 		(property "Reference" "C3"
-			(at 191.77 35.56 0)
+			(at 181.61 35.56 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "200pF"
-			(at 191.77 60.96 0)
+			(at 181.61 60.96 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 189.23 48.26 0)
+			(at 179.07 48.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 189.23 48.26 0)
+			(at 179.07 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 179.07 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C201J5GACTU"
+			(at 179.07 48.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -1593,19 +1665,19 @@
 ))
 	)
 	(label "LPF_2"
-		(at 189.23 44.45 90)
+		(at 179.07 44.45 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "bd9a4f69-3fff-5409-9a85-e70c2d952f39")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 189.23 52.07 270)
+		(at 179.07 52.07 270)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "2c370abc-ca40-5ea9-ab85-6cb18e926282")
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 201.93 48.26 0)
+		(at 190.5 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1613,19 +1685,27 @@
 		(dnp no)
 		(uuid "15b0cfd1-c74e-5e1f-9e66-bdf2f3a581f1")
 		(property "Reference" "L3"
-			(at 204.47 35.56 0)
+			(at 193.04 35.56 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "330nH"
-			(at 204.47 62.23 0)
+			(at 193.04 62.23 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 201.93 48.26 0)
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
+			(at 190.5 48.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 201.93 48.26 0)
+			(at 190.5 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 190.5 48.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-331XJRC"
+			(at 190.5 48.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -1642,18 +1722,18 @@
 ))
 	)
 	(label "LPF_2"
-		(at 201.93 44.45 90)
+		(at 190.5 44.45 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "2adda32f-be37-5abe-84ce-7ff5ba8e180e")
 	)
 	(label "LPF_OUT"
-		(at 201.93 52.07 270)
+		(at 190.5 52.07 270)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "9f783361-e93c-5748-8716-f90940dcca69")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 213.36 50.8 0)
+		(at 203.2 50.8 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1661,19 +1741,27 @@
 		(dnp no)
 		(uuid "d0ee5fa2-c0a5-5165-ab9e-a190aefe9149")
 		(property "Reference" "C4"
-			(at 215.9 35.56 0)
+			(at 205.74 35.56 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "110pF"
-			(at 215.9 63.5 0)
+			(at 205.74 63.5 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 213.36 50.8 0)
+			(at 203.2 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 213.36 50.8 0)
+			(at 203.2 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 203.2 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C111J5GACTU"
+			(at 203.2 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -1690,13 +1778,13 @@
 ))
 	)
 	(label "LPF_OUT"
-		(at 213.36 46.99 90)
+		(at 203.2 46.99 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "e4cf92c6-7a4f-50e9-ad94-e2eb7f9cf85e")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 213.36 54.61 270)
+		(at 203.2 54.61 270)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "790d2d9f-f1fd-5d33-b426-5f39b49dc6dc")
 	)
@@ -1723,11 +1811,19 @@
 			(at 31.75 109.22 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm"
 			(at 45.72 100.33 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 45.72 100.33 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "pSemi"
+			(at 45.72 100.33 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "PE42520C-Z"
 			(at 45.72 100.33 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1866,6 +1962,14 @@
 			(at 82.55 105.41 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 82.55 105.41 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 82.55 105.41 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "21e82861-95bf-55f6-909a-55419f7bbcdb")
 		)
@@ -1914,11 +2018,19 @@
 			(at 31.75 181.61 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
 			(at 45.72 163.83 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 45.72 163.83 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "pSemi"
+			(at 45.72 163.83 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "PE42582"
 			(at 45.72 163.83 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2132,6 +2244,14 @@
 			(at 81.28 161.29 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 81.28 161.29 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 81.28 161.29 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "01feaac9-5457-5e90-87ef-9a4d9d61b261")
 		)
@@ -2174,11 +2294,19 @@
 			(at 104.14 181.61 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
 			(at 118.11 163.83 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 118.11 163.83 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "pSemi"
+			(at 118.11 163.83 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "PE42582"
 			(at 118.11 163.83 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2393,6 +2521,14 @@
 			(at 153.67 161.29 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 153.67 161.29 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 153.67 161.29 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "ba0e2433-16e1-508c-ad4e-1e2c75d20e65")
 		)
@@ -2441,11 +2577,19 @@
 			(at 24.13 233.68 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 21.59 220.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 21.59 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C682J5GACTU"
 			(at 21.59 220.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2490,11 +2634,19 @@
 			(at 35.56 231.14 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 33.02 220.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 33.02 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 33.02 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-223XJRC"
 			(at 33.02 220.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2538,11 +2690,19 @@
 			(at 46.99 234.95 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 44.45 222.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 44.45 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 44.45 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C133J5GACTU"
 			(at 44.45 222.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2587,11 +2747,19 @@
 			(at 59.69 232.41 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 57.15 222.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 57.15 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 57.15 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-223XJRC"
 			(at 57.15 222.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2635,11 +2803,19 @@
 			(at 71.12 234.95 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 68.58 222.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 68.58 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 68.58 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C133J5GACTU"
 			(at 68.58 222.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2684,11 +2860,19 @@
 			(at 83.82 231.14 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 81.28 222.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 81.28 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 81.28 222.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-223XJRC"
 			(at 81.28 222.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2732,11 +2916,19 @@
 			(at 95.25 233.68 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 92.71 220.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 92.71 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 92.71 220.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C682J5GACTU"
 			(at 92.71 220.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2787,11 +2979,19 @@
 			(at 24.13 283.21 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 21.59 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 21.59 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C562J5GACTU"
 			(at 21.59 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2835,11 +3035,19 @@
 			(at 35.56 285.75 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 33.02 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 33.02 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 33.02 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-123XJRC"
 			(at 33.02 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2892,6 +3100,14 @@
 			(at 44.45 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 44.45 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C332J5GACTU"
+			(at 44.45 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "caf0444e-9499-5394-8046-bcb913602166")
 		)
@@ -2932,11 +3148,19 @@
 			(at 59.69 285.75 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 57.15 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 57.15 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 57.15 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-103XJRC"
 			(at 57.15 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2989,6 +3213,14 @@
 			(at 68.58 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 68.58 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C332J5GACTU"
+			(at 68.58 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "1a614c1f-df95-5102-bab3-e067928b781b")
 		)
@@ -3029,11 +3261,19 @@
 			(at 83.82 285.75 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 81.28 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 81.28 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 81.28 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-123XJRC"
 			(at 81.28 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3078,11 +3318,19 @@
 			(at 95.25 283.21 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 92.71 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 92.71 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 92.71 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0805C562J5GACTU"
 			(at 92.71 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3134,6 +3382,14 @@
 			(at 105.41 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 105.41 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C202J5GACTU"
+			(at 105.41 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "64eab230-2048-5aef-9310-54c98471989e")
 		)
@@ -3175,11 +3431,19 @@
 			(at 119.38 283.21 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 116.84 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 116.84 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 116.84 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-682XJRC"
 			(at 116.84 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3231,6 +3495,14 @@
 			(at 129.54 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 129.54 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C362J5GACTU"
+			(at 129.54 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "9b22b97b-21d8-52bb-ab64-b9545cd3b175")
 		)
@@ -3272,11 +3544,19 @@
 			(at 143.51 283.21 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 140.97 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 140.97 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 140.97 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-682XJRC"
 			(at 140.97 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3328,6 +3608,14 @@
 			(at 152.4 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 152.4 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C362J5GACTU"
+			(at 152.4 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "c62f95c0-98b2-595c-a1c6-bc546af8f7e2")
 		)
@@ -3369,11 +3657,19 @@
 			(at 167.64 281.94 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 165.1 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 165.1 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 165.1 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-682XJRC"
 			(at 165.1 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3422,6 +3718,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 176.53 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 176.53 273.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C202J5GACTU"
 			(at 176.53 273.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3480,6 +3784,14 @@
 			(at 21.59 323.85 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 323.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C162J5GACTU"
+			(at 21.59 323.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "288b41a6-bbe9-5e76-8fc6-db16ceb13957")
 		)
@@ -3520,11 +3832,19 @@
 			(at 35.56 337.82 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 33.02 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 33.02 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 33.02 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-332XJRC"
 			(at 33.02 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3577,6 +3897,14 @@
 			(at 44.45 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 44.45 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C911J5GACTU"
+			(at 44.45 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "4ce5e5d5-209c-5a1a-a550-ee9e1ac6fb80")
 		)
@@ -3617,11 +3945,19 @@
 			(at 59.69 337.82 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 57.15 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 57.15 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 57.15 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-332XJRC"
 			(at 57.15 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3674,6 +4010,14 @@
 			(at 68.58 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 68.58 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C911J5GACTU"
+			(at 68.58 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "0b8843e8-eae3-5dcd-a973-69926529479f")
 		)
@@ -3714,11 +4058,19 @@
 			(at 83.82 337.82 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 81.28 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 81.28 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 81.28 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-332XJRC"
 			(at 81.28 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3771,6 +4123,14 @@
 			(at 92.71 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 92.71 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C162J5GACTU"
+			(at 92.71 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "8ac8616c-ae77-5c11-bfdd-271c7b6d2d3a")
 		)
@@ -3819,6 +4179,14 @@
 			(at 105.41 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 105.41 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C112J5GACTU"
+			(at 105.41 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "2ef7d82d-9db1-51d9-8737-687013b34cf8")
 		)
@@ -3860,11 +4228,19 @@
 			(at 119.38 335.28 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 116.84 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 116.84 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 116.84 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-332XJRC"
 			(at 116.84 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3916,6 +4292,14 @@
 			(at 129.54 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 129.54 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C202J5GACTU"
+			(at 129.54 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "3e2908cd-746d-59a4-8e75-8056f255adb5")
 		)
@@ -3957,11 +4341,19 @@
 			(at 143.51 335.28 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 140.97 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 140.97 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 140.97 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-392XJRC"
 			(at 140.97 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4013,6 +4405,14 @@
 			(at 152.4 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 152.4 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C202J5GACTU"
+			(at 152.4 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "88774ccb-9642-5874-8769-f73d09879ab1")
 		)
@@ -4054,11 +4454,19 @@
 			(at 167.64 334.01 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 165.1 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 165.1 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 165.1 325.12 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-332XJRC"
 			(at 165.1 325.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4107,6 +4515,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 176.53 323.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 176.53 323.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C112J5GACTU"
 			(at 176.53 323.85 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4165,6 +4581,14 @@
 			(at 21.59 374.65 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 374.65 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C911J5GACTU"
+			(at 21.59 374.65 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "24291c6d-1346-5fda-b20f-f988e3ecc91c")
 		)
@@ -4205,11 +4629,19 @@
 			(at 35.56 388.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 33.02 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 33.02 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 33.02 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-182XJRC"
 			(at 33.02 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4262,6 +4694,14 @@
 			(at 44.45 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 44.45 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C511J5GACTU"
+			(at 44.45 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "9eaaeece-439d-5db2-98ad-8cb684bf6dcf")
 		)
@@ -4302,11 +4742,19 @@
 			(at 59.69 388.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 57.15 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 57.15 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 57.15 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-182XJRC"
 			(at 57.15 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4359,6 +4807,14 @@
 			(at 68.58 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 68.58 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C511J5GACTU"
+			(at 68.58 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "54d12d61-61d9-523e-b926-7be7454be86c")
 		)
@@ -4399,11 +4855,19 @@
 			(at 83.82 388.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 81.28 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 81.28 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 81.28 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-182XJRC"
 			(at 81.28 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4456,6 +4920,14 @@
 			(at 92.71 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 92.71 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C911J5GACTU"
+			(at 92.71 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "c622bd07-db76-52dc-836b-7763f9410077")
 		)
@@ -4504,6 +4976,14 @@
 			(at 105.41 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 105.41 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C621J5GACTU"
+			(at 105.41 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "aec72819-7458-5a6c-bbaf-82ba2dbfe7a3")
 		)
@@ -4545,11 +5025,19 @@
 			(at 119.38 386.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 116.84 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 116.84 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 116.84 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-182XJRC"
 			(at 116.84 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4601,6 +5089,14 @@
 			(at 129.54 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 129.54 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C112J5GACTU"
+			(at 129.54 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "22c6eba6-68ab-5e32-8017-f231583dff74")
 		)
@@ -4642,11 +5138,19 @@
 			(at 143.51 386.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 140.97 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 140.97 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 140.97 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-182XJRC"
 			(at 140.97 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4698,6 +5202,14 @@
 			(at 152.4 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 152.4 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C112J5GACTU"
+			(at 152.4 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "404cc5b3-705f-5a1c-8717-3668485fbfa8")
 		)
@@ -4739,11 +5251,19 @@
 			(at 167.64 384.81 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 165.1 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 165.1 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 165.1 375.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-182XJRC"
 			(at 165.1 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4792,6 +5312,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 176.53 374.65 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 176.53 374.65 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C621J5GACTU"
 			(at 176.53 374.65 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4850,6 +5378,14 @@
 			(at 21.59 425.45 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 425.45 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C471J5GACTU"
+			(at 21.59 425.45 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "25100cd9-8002-59e5-93f9-b86154f2b0a6")
 		)
@@ -4890,11 +5426,19 @@
 			(at 35.56 439.42 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 33.02 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 33.02 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 33.02 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-102XJRC"
 			(at 33.02 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4947,6 +5491,14 @@
 			(at 44.45 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 44.45 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C271J5GACTU"
+			(at 44.45 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "54acef30-56c9-52f7-8f1c-b615f07ffe3e")
 		)
@@ -4987,11 +5539,19 @@
 			(at 59.69 439.42 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 57.15 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 57.15 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 57.15 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-821XJRC"
 			(at 57.15 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5044,6 +5604,14 @@
 			(at 68.58 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 68.58 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C271J5GACTU"
+			(at 68.58 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "011dd1cd-889b-5a11-9dde-bb96da80e826")
 		)
@@ -5084,11 +5652,19 @@
 			(at 83.82 439.42 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 81.28 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 81.28 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 81.28 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-102XJRC"
 			(at 81.28 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5141,6 +5717,14 @@
 			(at 92.71 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 92.71 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C471J5GACTU"
+			(at 92.71 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "c6f1ee33-a71d-5603-bd49-42d04eba2003")
 		)
@@ -5189,6 +5773,14 @@
 			(at 105.41 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 105.41 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C331J5GACTU"
+			(at 105.41 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "65d192bf-1c8a-5531-a1f2-f27143543c37")
 		)
@@ -5230,11 +5822,19 @@
 			(at 119.38 436.88 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 116.84 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 116.84 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 116.84 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-102XJRC"
 			(at 116.84 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5286,6 +5886,14 @@
 			(at 129.54 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 129.54 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C561J5GACTU"
+			(at 129.54 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "26b53352-fd7f-5f0b-a19d-13cef5deb405")
 		)
@@ -5327,11 +5935,19 @@
 			(at 143.51 436.88 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 140.97 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 140.97 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 140.97 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-102XJRC"
 			(at 140.97 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5383,6 +5999,14 @@
 			(at 152.4 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 152.4 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C561J5GACTU"
+			(at 152.4 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "f27b2ec8-0133-5fd8-8c12-f0a7c39ce697")
 		)
@@ -5424,11 +6048,19 @@
 			(at 167.64 435.61 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1812CS"
 			(at 165.1 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 165.1 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 165.1 426.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1812CS-102XJRC"
 			(at 165.1 426.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5477,6 +6109,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 176.53 425.45 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 176.53 425.45 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C331J5GACTU"
 			(at 176.53 425.45 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5535,6 +6175,14 @@
 			(at 21.59 476.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 476.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C271J5GACTU"
+			(at 21.59 476.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "d252cd2b-274e-5487-b267-3a38925b9304")
 		)
@@ -5575,11 +6223,19 @@
 			(at 35.56 490.22 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 33.02 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 33.02 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 33.02 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-561XJRC"
 			(at 33.02 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5632,6 +6288,14 @@
 			(at 44.45 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 44.45 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C151J5GACTU"
+			(at 44.45 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "a62993b4-26e7-5aad-845c-cd3806310676")
 		)
@@ -5672,11 +6336,19 @@
 			(at 59.69 490.22 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 57.15 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 57.15 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 57.15 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-471XJRC"
 			(at 57.15 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5729,6 +6401,14 @@
 			(at 68.58 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 68.58 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C151J5GACTU"
+			(at 68.58 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "aeb73e47-d444-5d70-95de-2b3c4a98bea2")
 		)
@@ -5769,11 +6449,19 @@
 			(at 83.82 490.22 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 81.28 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 81.28 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 81.28 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-561XJRC"
 			(at 81.28 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5826,6 +6514,14 @@
 			(at 92.71 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 92.71 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C271J5GACTU"
+			(at 92.71 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "4a4442f5-2bf4-5290-a6f5-85061bf2d6e2")
 		)
@@ -5874,6 +6570,14 @@
 			(at 105.41 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 105.41 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C181J5GACTU"
+			(at 105.41 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "5e41a974-6382-5003-87a9-efc4ff9cd978")
 		)
@@ -5915,11 +6619,19 @@
 			(at 119.38 487.68 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 116.84 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 116.84 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 116.84 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-561XJRC"
 			(at 116.84 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5971,6 +6683,14 @@
 			(at 129.54 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 129.54 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C331J5GACTU"
+			(at 129.54 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "645e0bf2-e210-519c-94b5-69146b6bad39")
 		)
@@ -6012,11 +6732,19 @@
 			(at 143.51 487.68 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 140.97 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 140.97 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 140.97 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-561XJRC"
 			(at 140.97 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6068,6 +6796,14 @@
 			(at 152.4 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 152.4 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C331J5GACTU"
+			(at 152.4 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "a0f05705-73cb-5300-8d7b-1886d7e6fdd4")
 		)
@@ -6109,11 +6845,19 @@
 			(at 167.64 486.41 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 165.1 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 165.1 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 165.1 477.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-561XJRC"
 			(at 165.1 477.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6162,6 +6906,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 176.53 476.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 176.53 476.25 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C181J5GACTU"
 			(at 176.53 476.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6220,6 +6972,14 @@
 			(at 21.59 527.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 527.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C151J5GACTU"
+			(at 21.59 527.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "27d6970f-cfea-5ad5-97c4-3594411fbcbc")
 		)
@@ -6260,11 +7020,19 @@
 			(at 35.56 541.02 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 33.02 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 33.02 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 33.02 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-271XJRC"
 			(at 33.02 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6317,6 +7085,14 @@
 			(at 44.45 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 44.45 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C820J5GACTU"
+			(at 44.45 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "a3fa2e39-aab0-5bab-999d-313d8718d085")
 		)
@@ -6357,11 +7133,19 @@
 			(at 59.69 541.02 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 57.15 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 57.15 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 57.15 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-271XJRC"
 			(at 57.15 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6414,6 +7198,14 @@
 			(at 68.58 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 68.58 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C820J5GACTU"
+			(at 68.58 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "1527f5f9-ac95-57c9-816c-5a67f22396b3")
 		)
@@ -6454,11 +7246,19 @@
 			(at 83.82 541.02 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 81.28 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 81.28 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 81.28 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-271XJRC"
 			(at 81.28 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6511,6 +7311,14 @@
 			(at 92.71 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 92.71 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C151J5GACTU"
+			(at 92.71 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "70b14b0b-2e99-5f2a-bb7f-0f0f62dad7da")
 		)
@@ -6559,6 +7367,14 @@
 			(at 105.41 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 105.41 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C121J5GACTU"
+			(at 105.41 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "17d523d7-6375-5c06-90f1-5ae89e11c58f")
 		)
@@ -6600,11 +7416,19 @@
 			(at 119.38 538.48 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 116.84 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 116.84 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 116.84 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-331XJRC"
 			(at 116.84 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6656,6 +7480,14 @@
 			(at 129.54 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 129.54 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C221J5GACTU"
+			(at 129.54 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "6370a687-ff6c-5dd9-9cd3-1ed3a40ab293")
 		)
@@ -6697,11 +7529,19 @@
 			(at 143.51 538.48 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 140.97 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 140.97 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 140.97 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-391XJRC"
 			(at 140.97 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6753,6 +7593,14 @@
 			(at 152.4 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 152.4 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C221J5GACTU"
+			(at 152.4 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "e317b544-3756-5132-a90b-d578270428a2")
 		)
@@ -6794,11 +7642,19 @@
 			(at 167.64 537.21 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "SDRP:L_Coilcraft_1008CS"
 			(at 165.1 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 165.1 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 165.1 528.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "1008CS-331XJRC"
 			(at 165.1 528.32 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6847,6 +7703,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 176.53 527.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 176.53 527.05 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0603C121J5GACTU"
 			(at 176.53 527.05 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
