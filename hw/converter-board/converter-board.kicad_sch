@@ -1,0 +1,142 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "71b41e66-a9ec-5ae6-9f26-a28a42f8e75c")
+	(paper "A4")
+	(title_block
+		(title "SDR-Preselector converter board")
+		(rev "A")
+	)
+	(lib_symbols)
+	(text "SDR-Preselector converter board, revision A (first pass)\n\nSignal path:\n  VHF/UHF ANT > ESD diode > limiter > test switch > SP8T > 8 band-pass filters > SP8T\n  > 2.6 GHz low-pass > LNA 1 / bypass > LNA 2 / bypass > attenuator > mixer 1 (LO1)\n  > 3.5 GHz filter > amplifier > 3.5 GHz filter > mixer 2 (LO2)\n  > SP4T > SAW 433.92 / 915 / 1575.42 MHz or straight through > SP4T > amplifier\n  > converter / AUX IN switch > attenuator > IF OUT\n\nStacks on the HF board: control and 5 V through the 20-pin header, reference, test source\nand AUX IN by coax.\n\nParts are connected by net labels, not drawn wires.\nThis file is generated: edit hw/converter-board/gen_conv.py and run it again.\nNet list for review: hw/converter-board/netlist.txt"
+		(exclude_from_sim no)
+		(at 20 20 0)
+		(effects (font (size 1.6 1.6)) (justify left top))
+		(uuid "812659de-72d0-5b1e-a8b7-f5541fbd48e9")
+	)
+	(sheet
+		(at 190 25)
+		(size 70 14)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "1f7d4eda-f422-5ad9-be16-65b33804bf0e")
+		(property "Sheetname" "Input protection and band-pass bank"
+			(at 190 24.3 0)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
+		)
+		(property "Sheetfile" "input-filters.kicad_sch"
+			(at 190 39.6 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances (project "converter-board"
+	(path "/71b41e66-a9ec-5ae6-9f26-a28a42f8e75c"
+		(page "2")
+	)
+))
+	)
+	(sheet
+		(at 190 47)
+		(size 70 14)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "e7ba39c4-bdb0-5ffc-8fea-0b6981af347b")
+		(property "Sheetname" "Low-noise amplifiers, mixer 1 and first IF"
+			(at 190 46.3 0)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
+		)
+		(property "Sheetfile" "lna-mixer1.kicad_sch"
+			(at 190 61.6 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances (project "converter-board"
+	(path "/71b41e66-a9ec-5ae6-9f26-a28a42f8e75c"
+		(page "3")
+	)
+))
+	)
+	(sheet
+		(at 190 69)
+		(size 70 14)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "c20d5172-5e4f-5807-9cea-3ffee394f372")
+		(property "Sheetname" "Mixer 2, SAW bank and output"
+			(at 190 68.3 0)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
+		)
+		(property "Sheetfile" "mixer2-output.kicad_sch"
+			(at 190 83.6 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances (project "converter-board"
+	(path "/71b41e66-a9ec-5ae6-9f26-a28a42f8e75c"
+		(page "4")
+	)
+))
+	)
+	(sheet
+		(at 190 91)
+		(size 70 14)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "673219b2-21a2-5b5a-a43f-87f6d196bff0")
+		(property "Sheetname" "Local oscillators LO1 and LO2 (LMX2572)"
+			(at 190 90.3 0)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
+		)
+		(property "Sheetfile" "synthesizers.kicad_sch"
+			(at 190 105.6 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances (project "converter-board"
+	(path "/71b41e66-a9ec-5ae6-9f26-a28a42f8e75c"
+		(page "5")
+	)
+))
+	)
+	(sheet
+		(at 190 113)
+		(size 70 14)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "08350502-f3c0-5fb3-9a50-9a76f4c7269e")
+		(property "Sheetname" "Stacking header, control lines and power"
+			(at 190 112.3 0)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
+		)
+		(property "Sheetfile" "control-power.kicad_sch"
+			(at 190 127.6 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances (project "converter-board"
+	(path "/71b41e66-a9ec-5ae6-9f26-a28a42f8e75c"
+		(page "6")
+	)
+))
+	)
+	(sheet_instances (path "/"
+	(page "1")
+))
+	(embedded_fonts no)
+)
