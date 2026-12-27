@@ -1207,6 +1207,14 @@
 			(at 27.94 41.91 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Samtec"
+			(at 27.94 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "SMA-J-P-H-ST-EM1"
+			(at 27.94 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "0ee26b9b-3016-5bb7-b299-f18810bd3bf8")
 		)
@@ -1253,6 +1261,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 53.34 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 53.34 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "TPD1E0B04DPYR"
 			(at 53.34 41.91 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1311,6 +1327,14 @@
 			(at 80.01 46.99 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 80.01 46.99 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C103K5RACTU"
+			(at 80.01 46.99 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "742255a8-a55b-545f-800f-e0093d518a28")
 		)
@@ -1357,11 +1381,19 @@
 			(at 99.06 46.99 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
+		(property "Footprint" "RF_Mini-Circuits:Mini-Circuits_TT1224_ClockwisePinNumbering"
 			(at 109.22 41.91 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 109.22 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 109.22 41.91 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RLM-33+"
 			(at 109.22 41.91 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1443,6 +1475,14 @@
 			(at 30.48 96.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Samtec"
+			(at 30.48 96.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "SMA-J-P-H-ST-EM1"
+			(at 30.48 96.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "a1e3ef84-3239-5c20-85f7-b892794e51ca")
 		)
@@ -1489,6 +1529,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 41.91 104.14 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 41.91 104.14 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C103K5RACTU"
 			(at 41.91 104.14 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1543,6 +1591,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 81.28 100.33 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "pSemi"
+			(at 81.28 100.33 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "PE42520C-Z"
 			(at 81.28 100.33 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1680,6 +1736,14 @@
 			(at 115.57 105.41 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 115.57 105.41 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 115.57 105.41 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "df4d9045-c36c-5624-91bf-029c34d80c14")
 		)
@@ -1733,6 +1797,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 46.99 166.37 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "pSemi"
+			(at 46.99 166.37 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "PE42582"
 			(at 46.99 166.37 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1946,6 +2018,14 @@
 			(at 76.2 162.56 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 76.2 162.56 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 76.2 162.56 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "5d791028-c541-5192-9486-54b6022c8c4b")
 		)
@@ -1993,6 +2073,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 114.3 166.37 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "pSemi"
+			(at 114.3 166.37 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "PE42582"
 			(at 114.3 166.37 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2206,6 +2294,14 @@
 			(at 144.78 162.56 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 144.78 162.56 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C104K4RACTU"
+			(at 144.78 162.56 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "21e82861-95bf-55f6-909a-55419f7bbcdb")
 		)
@@ -2262,6 +2358,14 @@
 			(at 21.59 224.79 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 224.79 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C101J5GACTU"
+			(at 21.59 224.79 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "01feaac9-5457-5e90-87ef-9a4d9d61b261")
 		)
@@ -2307,6 +2411,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 33.02 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 33.02 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-181XJRC"
 			(at 33.02 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2359,6 +2471,14 @@
 			(at 44.45 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 44.45 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C560J5GACTU"
+			(at 44.45 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "ba0e2433-16e1-508c-ad4e-1e2c75d20e65")
 		)
@@ -2404,6 +2524,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 57.15 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 57.15 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-181XJRC"
 			(at 57.15 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2456,6 +2584,14 @@
 			(at 68.58 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 68.58 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C560J5GACTU"
+			(at 68.58 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "cfac2d63-8d9d-5fd2-9cb0-09fa108bf9a8")
 		)
@@ -2501,6 +2637,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 81.28 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 81.28 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-181XJRC"
 			(at 81.28 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2553,6 +2697,14 @@
 			(at 92.71 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 92.71 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C101J5GACTU"
+			(at 92.71 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "b8548d20-4a92-5284-95d3-03e8e7ca4d56")
 		)
@@ -2598,6 +2750,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 105.41 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 105.41 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C470J5GACTU"
 			(at 105.41 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2650,6 +2810,14 @@
 			(at 116.84 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 116.84 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-151XJRC"
+			(at 116.84 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "afc17c81-44f0-5aaf-9f72-fee2d90820c4")
 		)
@@ -2695,6 +2863,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 129.54 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 129.54 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C820J5GACTU"
 			(at 129.54 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2747,6 +2923,14 @@
 			(at 140.97 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 140.97 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-151XJRC"
+			(at 140.97 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "215f8a88-4f2c-51f3-a32e-de7b82ebdd4f")
 		)
@@ -2792,6 +2976,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 152.4 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 152.4 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C820J5GACTU"
 			(at 152.4 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2844,6 +3036,14 @@
 			(at 165.1 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 165.1 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-151XJRC"
+			(at 165.1 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "a0f7edea-8f8e-59d8-8b7d-6c6677a7adc1")
 		)
@@ -2889,6 +3089,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 176.53 224.79 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 176.53 224.79 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C470J5GACTU"
 			(at 176.53 224.79 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2947,6 +3155,14 @@
 			(at 21.59 276.86 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 276.86 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C390J5GACTU"
+			(at 21.59 276.86 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "1a614c1f-df95-5102-bab3-e067928b781b")
 		)
@@ -2992,6 +3208,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 33.02 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 33.02 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-820XJRC"
 			(at 33.02 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3044,6 +3268,14 @@
 			(at 44.45 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 44.45 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C220J5GACTU"
+			(at 44.45 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "aed3d1a3-307d-5c82-b405-63d64787d054")
 		)
@@ -3089,6 +3321,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 57.15 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 57.15 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-680XJRC"
 			(at 57.15 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3141,6 +3381,14 @@
 			(at 68.58 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 68.58 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C220J5GACTU"
+			(at 68.58 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "64eab230-2048-5aef-9310-54c98471989e")
 		)
@@ -3186,6 +3434,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 81.28 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 81.28 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-820XJRC"
 			(at 81.28 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3238,6 +3494,14 @@
 			(at 92.71 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 92.71 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C390J5GACTU"
+			(at 92.71 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "9b22b97b-21d8-52bb-ab64-b9545cd3b175")
 		)
@@ -3283,6 +3547,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 105.41 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 105.41 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C300J5GACTU"
 			(at 105.41 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3335,6 +3607,14 @@
 			(at 116.84 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 116.84 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-820XJRC"
+			(at 116.84 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "bd1f2b13-3b9d-5fa0-a2f4-b09416fa9249")
 		)
@@ -3380,6 +3660,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 129.54 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 129.54 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C510J5GACTU"
 			(at 129.54 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3432,6 +3720,14 @@
 			(at 140.97 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 140.97 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-101XJRC"
+			(at 140.97 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "f0d14eaf-fc44-5c20-9548-47273015f5be")
 		)
@@ -3477,6 +3773,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 152.4 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 152.4 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C510J5GACTU"
 			(at 152.4 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3529,6 +3833,14 @@
 			(at 165.1 278.13 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 165.1 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-820XJRC"
+			(at 165.1 278.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "e357b529-8e92-5395-9690-b1d3113835ce")
 		)
@@ -3574,6 +3886,14 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 176.53 276.86 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 176.53 276.86 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C300J5GACTU"
 			(at 176.53 276.86 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3632,6 +3952,14 @@
 			(at 21.59 328.93 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 21.59 328.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-221XGRC"
+			(at 21.59 328.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "670be3ff-8192-5b94-80db-533bf3c1144e")
 		)
@@ -3645,7 +3973,7 @@
 	)
 ))
 	)
-	(text "FM trap"
+	(text "band 3"
 		(exclude_from_sim no)
 		(at 21.59 345.44 0)
 		(effects (font (size 1 1) (italic yes)) (justify left bottom))
@@ -3686,6 +4014,14 @@
 			(at 33.02 331.47 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 33.02 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C120G5GACTU"
+			(at 33.02 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "0b8843e8-eae3-5dcd-a973-69926529479f")
 		)
@@ -3698,6 +4034,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 33.02 347.98 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "754b5d8f-d16a-585d-8cfb-e6c8ef43ebac")
 	)
 	(label "VF3_T1"
 		(at 33.02 327.66 90)
@@ -3735,6 +4077,14 @@
 			(at 44.45 328.93 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 44.45 328.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-330XGRC"
+			(at 44.45 328.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "ed24471e-fc4e-5e76-8efc-75a2229dfa7a")
 		)
@@ -3748,7 +4098,7 @@
 	)
 ))
 	)
-	(text "FM trap"
+	(text "band 3"
 		(exclude_from_sim no)
 		(at 44.45 345.44 0)
 		(effects (font (size 1 1) (italic yes)) (justify left bottom))
@@ -3789,6 +4139,14 @@
 			(at 57.15 328.93 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 57.15 328.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C750G5GACTU"
+			(at 57.15 328.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "8ac8616c-ae77-5c11-bfdd-271c7b6d2d3a")
 		)
@@ -3801,6 +4159,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 57.15 345.44 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "afd92e89-8ef5-5b39-b6a1-81bcdf6cc22f")
 	)
 	(label "VF3A"
 		(at 57.15 325.12 90)
@@ -3837,6 +4201,14 @@
 			(at 68.58 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 68.58 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-151XGRC"
+			(at 68.58 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "56851c6d-f6e6-5adc-aa87-d5509513798f")
 		)
@@ -3850,7 +4222,7 @@
 	)
 ))
 	)
-	(text "FM trap"
+	(text "band 3"
 		(exclude_from_sim no)
 		(at 68.58 346.71 0)
 		(effects (font (size 1 1) (italic yes)) (justify left bottom))
@@ -3891,6 +4263,14 @@
 			(at 81.28 331.47 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 81.28 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C200G5GACTU"
+			(at 81.28 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "2ef7d82d-9db1-51d9-8737-687013b34cf8")
 		)
@@ -3903,6 +4283,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 81.28 347.98 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "0ede2031-0fb6-5a37-81d7-fe8154d8984a")
 	)
 	(label "VF3_T3"
 		(at 81.28 327.66 90)
@@ -3940,6 +4326,14 @@
 			(at 92.71 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 92.71 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-330XGRC"
+			(at 92.71 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "a15a82d8-893e-5e7c-a958-8023a9a161c0")
 		)
@@ -3953,7 +4347,7 @@
 	)
 ))
 	)
-	(text "FM trap"
+	(text "band 3"
 		(exclude_from_sim no)
 		(at 92.71 346.71 0)
 		(effects (font (size 1 1) (italic yes)) (justify left bottom))
@@ -3994,6 +4388,14 @@
 			(at 105.41 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 105.41 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C750G5GACTU"
+			(at 105.41 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "3e2908cd-746d-59a4-8e75-8056f255adb5")
 		)
@@ -4006,6 +4408,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 105.41 346.71 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "9cc3185b-5933-57de-84cb-0294f49580f1")
 	)
 	(label "VF3_2"
 		(at 105.41 326.39 90)
@@ -4042,6 +4450,14 @@
 			(at 116.84 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 116.84 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-221XGRC"
+			(at 116.84 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "6fa72138-08a5-57d5-a6ec-0c162a8e688e")
 		)
@@ -4055,7 +4471,7 @@
 	)
 ))
 	)
-	(text "FM trap"
+	(text "band 3"
 		(exclude_from_sim no)
 		(at 116.84 346.71 0)
 		(effects (font (size 1 1) (italic yes)) (justify left bottom))
@@ -4096,6 +4512,14 @@
 			(at 129.54 331.47 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 129.54 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C120G5GACTU"
+			(at 129.54 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "88774ccb-9642-5874-8769-f73d09879ab1")
 		)
@@ -4108,6 +4532,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 129.54 347.98 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "fffeca5a-d52d-5e94-863e-c7f300d5f435")
 	)
 	(label "VF3_T5"
 		(at 129.54 327.66 90)
@@ -4145,6 +4575,14 @@
 			(at 140.97 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 140.97 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C240G5GACTU"
+			(at 140.97 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "300198ee-e644-5598-be07-f8270d2ed22b")
 		)
@@ -4157,6 +4595,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 140.97 346.71 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "10da752e-25ca-56d0-bc9c-ae0d4c3e2069")
 	)
 	(label "VF3_4"
 		(at 140.97 326.39 90)
@@ -4193,6 +4637,14 @@
 			(at 152.4 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 152.4 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-470XGRC"
+			(at 152.4 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "08155ef6-d9d9-51d1-8db1-2e5b3c91795e")
 		)
@@ -4205,6 +4657,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "band 3"
+		(exclude_from_sim no)
+		(at 152.4 346.71 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "7960b777-5b8a-534a-8ca7-66fcc2f2a883")
 	)
 	(label "VF3_6"
 		(at 152.4 326.39 90)
@@ -4242,6 +4700,14 @@
 			(at 165.1 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 165.1 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C130G5GACTU"
+			(at 165.1 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "24291c6d-1346-5fda-b20f-f988e3ecc91c")
 		)
@@ -4254,6 +4720,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 165.1 346.71 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "f172e959-0cc5-51f3-a2af-ba662ed740a5")
 	)
 	(label "VF3_6"
 		(at 165.1 326.39 90)
@@ -4290,6 +4762,14 @@
 			(at 176.53 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 176.53 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-470XGRC"
+			(at 176.53 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "5af169a2-971d-5a55-9dd9-5f72950df4d4")
 		)
@@ -4302,6 +4782,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "band 3"
+		(exclude_from_sim no)
+		(at 176.53 346.71 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "2a0a411c-7910-5680-b057-b1b1aa2be92d")
 	)
 	(label "VF3_7"
 		(at 176.53 326.39 90)
@@ -4339,6 +4825,14 @@
 			(at 189.23 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 189.23 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C130G5GACTU"
+			(at 189.23 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "9eaaeece-439d-5db2-98ad-8cb684bf6dcf")
 		)
@@ -4351,6 +4845,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 189.23 346.71 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "d799031c-819e-5288-9860-355613a5c1a7")
 	)
 	(label "VF3_7"
 		(at 189.23 326.39 90)
@@ -4387,6 +4887,14 @@
 			(at 200.66 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 200.66 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-470XGRC"
+			(at 200.66 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "c80a7a55-9d99-5755-a0aa-2ba2f84caf42")
 		)
@@ -4399,6 +4907,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "band 3"
+		(exclude_from_sim no)
+		(at 200.66 346.71 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "99536312-eab4-5a03-ab17-e4b7bac2e8e9")
 	)
 	(label "VF3_8"
 		(at 200.66 326.39 90)
@@ -4436,6 +4950,14 @@
 			(at 213.36 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 213.36 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C240G5GACTU"
+			(at 213.36 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "54d12d61-61d9-523e-b926-7be7454be86c")
 		)
@@ -4448,6 +4970,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 213.36 346.71 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "488b274f-a4f4-550c-8610-ab9d22e405db")
 	)
 	(label "VF3_8"
 		(at 213.36 326.39 90)
@@ -4484,6 +5012,14 @@
 			(at 224.79 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 224.79 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C180G5GACTU"
+			(at 224.79 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "c622bd07-db76-52dc-836b-7763f9410077")
 		)
@@ -4496,6 +5032,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 224.79 346.71 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "8aa3e7dc-ac80-5f8a-b64b-405aef2b7617")
 	)
 	(label "VF3_9"
 		(at 224.79 326.39 90)
@@ -4533,6 +5075,14 @@
 			(at 237.49 330.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 237.49 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-560XGRC"
+			(at 237.49 330.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "34d942e7-041e-563f-a678-32226e0ce4d0")
 		)
@@ -4545,6 +5095,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "band 3"
+		(exclude_from_sim no)
+		(at 237.49 346.71 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "30f842a6-d8c8-58ab-8309-eafdf3bb6460")
 	)
 	(label "VF3_9"
 		(at 237.49 326.39 90)
@@ -4581,6 +5137,14 @@
 			(at 248.92 331.47 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 248.92 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C330G5GACTU"
+			(at 248.92 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "aec72819-7458-5a6c-bbaf-82ba2dbfe7a3")
 		)
@@ -4593,6 +5157,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 248.92 347.98 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "28658ecc-e9ea-54ce-9636-c38a3dfd4d0f")
 	)
 	(label "VF3_10"
 		(at 248.92 327.66 90)
@@ -4630,6 +5200,14 @@
 			(at 261.62 331.47 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 261.62 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-680XGRC"
+			(at 261.62 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "8092be70-d6a2-55c6-8e59-f0d3b383c474")
 		)
@@ -4642,6 +5220,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "band 3"
+		(exclude_from_sim no)
+		(at 261.62 347.98 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "8320e3b4-24f3-5284-9b44-affdd5218054")
 	)
 	(label "VF3_10"
 		(at 261.62 327.66 90)
@@ -4678,6 +5262,14 @@
 			(at 273.05 331.47 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 273.05 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C330G5GACTU"
+			(at 273.05 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "22c6eba6-68ab-5e32-8017-f231583dff74")
 		)
@@ -4690,6 +5282,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 273.05 347.98 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "e2de7ac3-10f5-582f-9f60-f9a8f282ad48")
 	)
 	(label "VF3_11"
 		(at 273.05 327.66 90)
@@ -4727,6 +5325,14 @@
 			(at 284.48 331.47 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Coilcraft"
+			(at 284.48 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-560XGRC"
+			(at 284.48 331.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "2577d279-5de0-5482-b865-c69cbdea4d31")
 		)
@@ -4739,6 +5345,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "band 3"
+		(exclude_from_sim no)
+		(at 284.48 346.71 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "3e29509a-35b2-5202-b8c5-0ae38762b6f4")
 	)
 	(label "VF3_11"
 		(at 284.48 327.66 90)
@@ -4775,6 +5387,14 @@
 			(at 297.18 328.93 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "Manufacturer" "Kemet"
+			(at 297.18 328.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C180G5GACTU"
+			(at 297.18 328.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1"
 			(uuid "404cc5b3-705f-5a1c-8717-3668485fbfa8")
 		)
@@ -4787,6 +5407,12 @@
 		(unit 1)
 	)
 ))
+	)
+	(text "2 %"
+		(exclude_from_sim no)
+		(at 297.18 345.44 0)
+		(effects (font (size 1 1) (italic yes)) (justify left bottom))
+		(uuid "fe076f29-0ce3-5a5a-846f-1d63b346a061")
 	)
 	(label "VF3B"
 		(at 297.18 325.12 90)
@@ -4801,13 +5427,13 @@
 	)
 	(text "Band 4: 190 to 450 MHz\nLumped high-pass, then LFCN-400+."
 		(exclude_from_sim no)
-		(at 15.24 358.14 0)
+		(at 15.24 359.41 0)
 		(effects (font (size 2 2) (bold yes)) (justify left top))
 		(uuid "0225b7e3-d33c-592e-9241-d4a38a8d8233")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 21.59 383.54 0)
+		(at 21.59 384.81 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4815,19 +5441,27 @@
 		(dnp no)
 		(uuid "8be6194b-0d88-5564-a4c5-58179e931c7f")
 		(property "Reference" "C35"
-			(at 24.13 372.11 0)
+			(at 24.13 373.38 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "15pF"
-			(at 24.13 394.97 0)
+			(at 24.13 396.24 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 21.59 383.54 0)
+			(at 21.59 384.81 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 21.59 383.54 0)
+			(at 21.59 384.81 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 21.59 384.81 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C150J5GACTU"
+			(at 21.59 384.81 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -4844,18 +5478,18 @@
 ))
 	)
 	(label "VF4A"
-		(at 21.59 379.73 90)
+		(at 21.59 381 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "d2d203ea-b8f1-5ff4-b154-095f10888203")
 	)
 	(label "VF4_1"
-		(at 21.59 387.35 270)
+		(at 21.59 388.62 270)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "0488d7cc-d719-5a3e-aaa9-1b6a5e625579")
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 33.02 384.81 0)
+		(at 33.02 386.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4863,19 +5497,27 @@
 		(dnp no)
 		(uuid "369e7895-6e90-5145-93d7-245d7b3d6de2")
 		(property "Reference" "L24"
-			(at 35.56 372.11 0)
+			(at 35.56 373.38 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "33nH"
-			(at 35.56 397.51 0)
+			(at 35.56 398.78 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 33.02 384.81 0)
+			(at 33.02 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 33.02 384.81 0)
+			(at 33.02 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 33.02 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-330XJRC"
+			(at 33.02 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -4892,19 +5534,19 @@
 ))
 	)
 	(label "VF4_1"
-		(at 33.02 381 90)
+		(at 33.02 382.27 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "512c357f-b34c-58b7-bee5-5bfb1615ac96")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 33.02 388.62 270)
+		(at 33.02 389.89 270)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "d4a7a747-eee7-5bfb-b944-640a2a6682f3")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 44.45 384.81 0)
+		(at 44.45 386.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4912,19 +5554,27 @@
 		(dnp no)
 		(uuid "1875df46-01a1-5f63-a4fb-f3b044401690")
 		(property "Reference" "C36"
-			(at 46.99 372.11 0)
+			(at 46.99 373.38 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "8.2pF"
-			(at 46.99 396.24 0)
+			(at 46.99 397.51 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 44.45 384.81 0)
+			(at 44.45 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 44.45 384.81 0)
+			(at 44.45 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 44.45 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C829C5GACTU"
+			(at 44.45 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -4941,18 +5591,18 @@
 ))
 	)
 	(label "VF4_1"
-		(at 44.45 381 90)
+		(at 44.45 382.27 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "be1b72c4-fbaa-55b9-a590-99632181ec43")
 	)
 	(label "VF4_2"
-		(at 44.45 388.62 270)
+		(at 44.45 389.89 270)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "fba5b1d5-ccbf-5fb2-972d-ebe1bcfd23b7")
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 57.15 384.81 0)
+		(at 57.15 386.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4960,19 +5610,27 @@
 		(dnp no)
 		(uuid "11deb55b-2c3e-5f7d-9d76-d2b74e748e71")
 		(property "Reference" "L25"
-			(at 59.69 372.11 0)
+			(at 59.69 373.38 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "27nH"
-			(at 59.69 397.51 0)
+			(at 59.69 398.78 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 57.15 384.81 0)
+			(at 57.15 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 57.15 384.81 0)
+			(at 57.15 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 57.15 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-270XJRC"
+			(at 57.15 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -4989,19 +5647,19 @@
 ))
 	)
 	(label "VF4_2"
-		(at 57.15 381 90)
+		(at 57.15 382.27 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "5a1df44f-6c69-51f1-96f4-681db6480983")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 57.15 388.62 270)
+		(at 57.15 389.89 270)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "f1fbaaf7-a906-54fc-bfab-ec196be73438")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 68.58 384.81 0)
+		(at 68.58 386.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5009,19 +5667,27 @@
 		(dnp no)
 		(uuid "f54c73d3-4f54-52ca-b297-6523e99ae179")
 		(property "Reference" "C37"
-			(at 71.12 372.11 0)
+			(at 71.12 373.38 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "8.2pF"
-			(at 71.12 396.24 0)
+			(at 71.12 397.51 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 68.58 384.81 0)
+			(at 68.58 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 68.58 384.81 0)
+			(at 68.58 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 68.58 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C829C5GACTU"
+			(at 68.58 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5038,18 +5704,18 @@
 ))
 	)
 	(label "VF4_2"
-		(at 68.58 381 90)
+		(at 68.58 382.27 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "a84f5eb6-4a8c-5eac-bbef-a2019d0ea850")
 	)
 	(label "VF4_3"
-		(at 68.58 388.62 270)
+		(at 68.58 389.89 270)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "845c473b-2c81-564c-9e35-155c87594a87")
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 81.28 384.81 0)
+		(at 81.28 386.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5057,19 +5723,27 @@
 		(dnp no)
 		(uuid "5de43e0c-c781-5d78-9400-8967ed550edc")
 		(property "Reference" "L26"
-			(at 83.82 372.11 0)
+			(at 83.82 373.38 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "33nH"
-			(at 83.82 397.51 0)
+			(at 83.82 398.78 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 81.28 384.81 0)
+			(at 81.28 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 81.28 384.81 0)
+			(at 81.28 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 81.28 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "0805CS-330XJRC"
+			(at 81.28 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5086,19 +5760,19 @@
 ))
 	)
 	(label "VF4_3"
-		(at 81.28 381 90)
+		(at 81.28 382.27 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "07297157-3259-5e73-a71f-ccd335654823")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 81.28 388.62 270)
+		(at 81.28 389.89 270)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "7fae71c8-df05-52c0-9292-a5c72c56137f")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 92.71 384.81 0)
+		(at 92.71 386.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5106,19 +5780,27 @@
 		(dnp no)
 		(uuid "178d36d2-4c57-5f2b-8d52-96be1b246f8d")
 		(property "Reference" "C38"
-			(at 95.25 372.11 0)
+			(at 95.25 373.38 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "15pF"
-			(at 95.25 396.24 0)
+			(at 95.25 397.51 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 92.71 384.81 0)
+			(at 92.71 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 92.71 384.81 0)
+			(at 92.71 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Kemet"
+			(at 92.71 386.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "C0402C150J5GACTU"
+			(at 92.71 386.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5135,18 +5817,18 @@
 ))
 	)
 	(label "VF4_3"
-		(at 92.71 381 90)
+		(at 92.71 382.27 90)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "63b2e263-c113-5a60-97de-7578f932200d")
 	)
 	(label "VF4_M"
-		(at 92.71 388.62 270)
+		(at 92.71 389.89 270)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "75b0cd89-a418-500d-8e69-a20aea347557")
 	)
 	(symbol
 		(lib_id "SDRP:FV1206")
-		(at 121.92 378.46 0)
+		(at 121.92 379.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5154,19 +5836,27 @@
 		(dnp no)
 		(uuid "3d69c796-14f4-543f-80a9-cf3fe68b71e2")
 		(property "Reference" "FL1"
-			(at 111.76 372.11 0)
+			(at 111.76 373.38 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "LFCN-400+"
-			(at 111.76 383.54 0)
+			(at 111.76 384.81 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
-			(at 121.92 378.46 0)
+		(property "Footprint" "SDRP:Mini-Circuits_FV1206"
+			(at 121.92 379.73 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 121.92 378.46 0)
+			(at 121.92 379.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 121.92 379.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "LFCN-400+"
+			(at 121.92 379.73 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5189,30 +5879,30 @@
 ))
 	)
 	(label "VF4_M"
-		(at 109.22 377.19 180)
+		(at 109.22 378.46 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "bb3c4a8f-a073-5104-8b00-fab23b7baeb7")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 109.22 379.73 180)
+		(at 109.22 381 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "ab1b7cb8-4237-50a2-b923-38b97a1682d4")
 	)
 	(label "VF4B"
-		(at 134.62 377.19 0)
+		(at 134.62 378.46 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "ed95793f-e792-5213-ac63-e17426e23cca")
 	)
 	(text "Band 5: 450 to 700 MHz\nCeramic high-pass then low-pass."
 		(exclude_from_sim no)
-		(at 15.24 410.21 0)
+		(at 15.24 411.48 0)
 		(effects (font (size 2 2) (bold yes)) (justify left top))
 		(uuid "9cc81688-39a3-530b-8412-066d78ff4e04")
 	)
 	(symbol
 		(lib_id "SDRP:FV1206")
-		(at 36.83 430.53 0)
+		(at 36.83 431.8 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5220,19 +5910,27 @@
 		(dnp no)
 		(uuid "39b3c239-41d3-57fa-8e26-8bb19e685ca6")
 		(property "Reference" "FL2"
-			(at 26.67 424.18 0)
+			(at 26.67 425.45 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "HFCN-440+"
-			(at 26.67 435.61 0)
+			(at 26.67 436.88 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
-			(at 36.83 430.53 0)
+		(property "Footprint" "SDRP:Mini-Circuits_FV1206"
+			(at 36.83 431.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 36.83 430.53 0)
+			(at 36.83 431.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 36.83 431.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "HFCN-440+"
+			(at 36.83 431.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5255,24 +5953,24 @@
 ))
 	)
 	(label "VF5A"
-		(at 24.13 429.26 180)
+		(at 24.13 430.53 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "6cba237f-3f98-5c82-a78e-570e2dc0fad2")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 24.13 431.8 180)
+		(at 24.13 433.07 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "317a1ac8-ade1-5465-8632-ae4960ea622f")
 	)
 	(label "VF5_M"
-		(at 49.53 429.26 0)
+		(at 49.53 430.53 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "ce2997ae-711f-5e9d-8cb8-f43c056a5460")
 	)
 	(symbol
 		(lib_id "SDRP:FV1206")
-		(at 81.28 430.53 0)
+		(at 81.28 431.8 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5280,19 +5978,27 @@
 		(dnp no)
 		(uuid "f59030a5-e513-5399-8167-21b9520df40a")
 		(property "Reference" "FL3"
-			(at 71.12 424.18 0)
+			(at 71.12 425.45 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "LFCN-630+"
-			(at 71.12 435.61 0)
+			(at 71.12 436.88 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
-			(at 81.28 430.53 0)
+		(property "Footprint" "SDRP:Mini-Circuits_FV1206"
+			(at 81.28 431.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 81.28 430.53 0)
+			(at 81.28 431.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 81.28 431.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "LFCN-630+"
+			(at 81.28 431.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5315,30 +6021,30 @@
 ))
 	)
 	(label "VF5_M"
-		(at 68.58 429.26 180)
+		(at 68.58 430.53 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "38bad25b-d9a9-5ad7-819d-7be32b7d62fd")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 68.58 431.8 180)
+		(at 68.58 433.07 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "8f61f7d5-6b45-5fcd-9585-02b5f1fcb00f")
 	)
 	(label "VF5B"
-		(at 93.98 429.26 0)
+		(at 93.98 430.53 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "b6edd322-90d5-5578-a450-2773e7664a33")
 	)
 	(text "Band 6: 700 to 1200 MHz\nCeramic high-pass then low-pass."
 		(exclude_from_sim no)
-		(at 15.24 448.31 0)
+		(at 15.24 449.58 0)
 		(effects (font (size 2 2) (bold yes)) (justify left top))
 		(uuid "dc3c6069-8156-54b8-bbb6-a24cd8c17ae7")
 	)
 	(symbol
 		(lib_id "SDRP:FV1206")
-		(at 36.83 468.63 0)
+		(at 36.83 469.9 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5346,19 +6052,27 @@
 		(dnp no)
 		(uuid "59765a55-95e9-5eec-a54a-8c777621c903")
 		(property "Reference" "FL4"
-			(at 26.67 462.28 0)
+			(at 26.67 463.55 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "HFCN-650+"
-			(at 26.67 473.71 0)
+			(at 26.67 474.98 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
-			(at 36.83 468.63 0)
+		(property "Footprint" "SDRP:Mini-Circuits_FV1206"
+			(at 36.83 469.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 36.83 468.63 0)
+			(at 36.83 469.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 36.83 469.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "HFCN-650+"
+			(at 36.83 469.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5381,24 +6095,24 @@
 ))
 	)
 	(label "VF6A"
-		(at 24.13 467.36 180)
+		(at 24.13 468.63 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "4889d4db-cd78-5971-b796-85e01ca1d4b1")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 24.13 469.9 180)
+		(at 24.13 471.17 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "136875ed-df14-50e6-80ff-df246e340687")
 	)
 	(label "VF6_M"
-		(at 49.53 467.36 0)
+		(at 49.53 468.63 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "737b1a79-28c3-5f09-a3e8-0f7693fec818")
 	)
 	(symbol
 		(lib_id "SDRP:FV1206")
-		(at 81.28 468.63 0)
+		(at 81.28 469.9 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5406,19 +6120,27 @@
 		(dnp no)
 		(uuid "9fd51d0f-543e-5e9e-9e18-e9c426548d57")
 		(property "Reference" "FL5"
-			(at 71.12 462.28 0)
+			(at 71.12 463.55 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "LFCN-1200+"
-			(at 71.12 473.71 0)
+			(at 71.12 474.98 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
-			(at 81.28 468.63 0)
+		(property "Footprint" "SDRP:Mini-Circuits_FV1206"
+			(at 81.28 469.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 81.28 468.63 0)
+			(at 81.28 469.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 81.28 469.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "LFCN-1200+"
+			(at 81.28 469.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5441,30 +6163,30 @@
 ))
 	)
 	(label "VF6_M"
-		(at 68.58 467.36 180)
+		(at 68.58 468.63 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "58a578cb-0607-57c4-9d95-0557851f8ddd")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 68.58 469.9 180)
+		(at 68.58 471.17 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "38a8ecac-003b-5d54-a422-7717e47c1c0f")
 	)
 	(label "VF6B"
-		(at 93.98 467.36 0)
+		(at 93.98 468.63 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "e0f5c5d9-30c3-5cc8-aa4b-d38ea94d0059")
 	)
 	(text "Band 7: 1200 to 1800 MHz\nCeramic high-pass then low-pass."
 		(exclude_from_sim no)
-		(at 15.24 486.41 0)
+		(at 15.24 487.68 0)
 		(effects (font (size 2 2) (bold yes)) (justify left top))
 		(uuid "2f437780-2453-5cf3-8644-a5d1476c4047")
 	)
 	(symbol
 		(lib_id "SDRP:FV1206")
-		(at 36.83 506.73 0)
+		(at 36.83 508 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5472,19 +6194,27 @@
 		(dnp no)
 		(uuid "0adc261d-16b8-50d5-893b-8995ff130f70")
 		(property "Reference" "FL6"
-			(at 26.67 500.38 0)
+			(at 26.67 501.65 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "HFCN-1200+"
-			(at 26.67 511.81 0)
+			(at 26.67 513.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
-			(at 36.83 506.73 0)
+		(property "Footprint" "SDRP:Mini-Circuits_FV1206"
+			(at 36.83 508 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 36.83 506.73 0)
+			(at 36.83 508 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 36.83 508 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "HFCN-1200+"
+			(at 36.83 508 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5507,24 +6237,24 @@
 ))
 	)
 	(label "VF7A"
-		(at 24.13 505.46 180)
+		(at 24.13 506.73 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "9b3e3463-cdda-501f-9be5-d8d8f6dbe422")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 24.13 508 180)
+		(at 24.13 509.27 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "b753ba3a-b56b-5644-a8de-fa45d051d2e1")
 	)
 	(label "VF7_M"
-		(at 49.53 505.46 0)
+		(at 49.53 506.73 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "0b3a68bb-de0d-53b1-8cc7-f04466833c93")
 	)
 	(symbol
 		(lib_id "SDRP:FV1206")
-		(at 81.28 506.73 0)
+		(at 81.28 508 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5532,19 +6262,27 @@
 		(dnp no)
 		(uuid "707f41eb-c362-5724-b08a-aef1ade4ba69")
 		(property "Reference" "FL7"
-			(at 71.12 500.38 0)
+			(at 71.12 501.65 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "LFCN-1800+"
-			(at 71.12 511.81 0)
+			(at 71.12 513.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
-			(at 81.28 506.73 0)
+		(property "Footprint" "SDRP:Mini-Circuits_FV1206"
+			(at 81.28 508 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 81.28 506.73 0)
+			(at 81.28 508 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 81.28 508 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "LFCN-1800+"
+			(at 81.28 508 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5567,30 +6305,30 @@
 ))
 	)
 	(label "VF7_M"
-		(at 68.58 505.46 180)
+		(at 68.58 506.73 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "5dfbc299-38c0-57da-bd13-217d59725780")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 68.58 508 180)
+		(at 68.58 509.27 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "9fd2ac28-d35a-564d-89ac-37f5843a3cd8")
 	)
 	(label "VF7B"
-		(at 93.98 505.46 0)
+		(at 93.98 506.73 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "30f70ff2-66a3-5d22-9070-4092072f77b6")
 	)
 	(text "Band 8: 1800 to 2500 MHz\nCeramic high-pass then low-pass."
 		(exclude_from_sim no)
-		(at 15.24 524.51 0)
+		(at 15.24 525.78 0)
 		(effects (font (size 2 2) (bold yes)) (justify left top))
 		(uuid "e007b7b0-b27c-536a-872e-2cf92ce8355f")
 	)
 	(symbol
 		(lib_id "SDRP:FV1206")
-		(at 36.83 544.83 0)
+		(at 36.83 546.1 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5598,19 +6336,27 @@
 		(dnp no)
 		(uuid "4eec2fca-ff8c-5063-8b25-79fd76115080")
 		(property "Reference" "FL8"
-			(at 26.67 538.48 0)
+			(at 26.67 539.75 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "HFCN-1600+"
-			(at 26.67 549.91 0)
+			(at 26.67 551.18 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
-			(at 36.83 544.83 0)
+		(property "Footprint" "SDRP:Mini-Circuits_FV1206"
+			(at 36.83 546.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 36.83 544.83 0)
+			(at 36.83 546.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 36.83 546.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "HFCN-1600+"
+			(at 36.83 546.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5633,24 +6379,24 @@
 ))
 	)
 	(label "VF8A"
-		(at 24.13 543.56 180)
+		(at 24.13 544.83 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "8089125d-338b-5f61-8d7c-4186bd5d4684")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 24.13 546.1 180)
+		(at 24.13 547.37 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "14f6ea31-826a-5825-86e3-87ddd6eb9af3")
 	)
 	(label "VF8_M"
-		(at 49.53 543.56 0)
+		(at 49.53 544.83 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "e802207c-422c-5782-9292-4d90c27e3fdb")
 	)
 	(symbol
 		(lib_id "SDRP:FV1206")
-		(at 81.28 544.83 0)
+		(at 81.28 546.1 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5658,19 +6404,27 @@
 		(dnp no)
 		(uuid "e36b7db3-c7ee-5449-9c63-bef0831345e5")
 		(property "Reference" "FL9"
-			(at 71.12 538.48 0)
+			(at 71.12 539.75 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "LFCN-2500+"
-			(at 71.12 549.91 0)
+			(at 71.12 551.18 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
-			(at 81.28 544.83 0)
+		(property "Footprint" "SDRP:Mini-Circuits_FV1206"
+			(at 81.28 546.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 81.28 544.83 0)
+			(at 81.28 546.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 81.28 546.1 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "LFCN-2500+"
+			(at 81.28 546.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
@@ -5693,30 +6447,30 @@
 ))
 	)
 	(label "VF8_M"
-		(at 68.58 543.56 180)
+		(at 68.58 544.83 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "143ba049-9e71-581d-9de3-03f3e74b31cd")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 68.58 546.1 180)
+		(at 68.58 547.37 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "f3dd5a9e-4eae-5fc1-a588-c26b36781300")
 	)
 	(label "VF8B"
-		(at 93.98 543.56 0)
+		(at 93.98 544.83 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "90df32d9-b661-5c9d-8c29-c42d0f5721be")
 	)
 	(text "Fixed low-pass\nRejects the first mixer's image (7.0 to 9.5 GHz) and signals at the first IF."
 		(exclude_from_sim no)
-		(at 15.24 562.61 0)
+		(at 15.24 563.88 0)
 		(effects (font (size 2 2) (bold yes)) (justify left top))
 		(uuid "faa4402b-9e52-57f0-adcf-9ca667c04d53")
 	)
 	(symbol
 		(lib_id "SDRP:LFCG-2600+")
-		(at 39.37 582.93 0)
+		(at 39.37 584.2 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5724,19 +6478,27 @@
 		(dnp no)
 		(uuid "6a50ffc3-c307-5d27-a7bb-30dd37c848c2")
 		(property "Reference" "FL10"
-			(at 29.21 576.58 0)
+			(at 29.21 577.85 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "LFCG-2600+"
-			(at 29.21 588.01 0)
+			(at 29.21 589.28 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" ""
-			(at 39.37 582.93 0)
+		(property "Footprint" "SDRP:Mini-Circuits_GE0805C-2"
+			(at 39.37 584.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
-			(at 39.37 582.93 0)
+			(at 39.37 584.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 39.37 584.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "LFCG-2600+"
+			(at 39.37 584.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "8"
@@ -5771,19 +6533,19 @@
 ))
 	)
 	(label "BANK_OUT"
-		(at 26.67 581.66 180)
+		(at 26.67 582.93 180)
 		(effects (font (size 1.27 1.27)) (justify right bottom))
 		(uuid "db65119e-2cba-56c7-995f-21996826d3c4")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 26.67 584.2 180)
+		(at 26.67 585.47 180)
 		(effects (font (size 1.27 1.27)) (justify right))
 		(uuid "942fce5d-8ca1-526e-bbac-5ce553075699")
 	)
 	(global_label "LPF_OUT"
 		(shape passive)
-		(at 52.07 581.66 0)
+		(at 52.07 582.93 0)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "364ff707-9fb7-5965-b8c8-9616e8c4db97")
 	)
