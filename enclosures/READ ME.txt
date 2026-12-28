@@ -1,0 +1,29 @@
+SDR PRESELECTOR ENCLOSURES
+
+Before you print or order anything: plug the two boards together and measure the gap
+between them beside the header. These files assume 11 mm. If yours is different, stop
+and have the files adjusted, since the jack rows move with it.
+
+3D PRINTED  (3d-printed)
+  Outside 230.2 x 98.6 x 41.6 mm without feet. PETG or ASA, 0.2 mm layers, 4 walls, 25 %.
+  Six parts, no supports, each fits a 200 x 200 mm bed. Use the 3MF plates, or the STLs.
+  Print the jack plate first and try it on the boards.
+
+SHEET METAL  (sheet-metal)
+  Outside 228.4 x 100.4 x 40.3 mm without feet.
+  Material: 5052 H32 aluminum, 0.063 in. Upload the STEP files, and choose bending.
+  sheet_base        1 bend up.   Hardware: 6 x SO-M3-12, standing up inside.
+  sheet_jack_plate  1 bend.      Hardware: 2 x S-M3-0, on top of the foot.
+  sheet_lid         2 bends down. No hardware. Powder coat if you like.
+  The flat DXFs are for checking, or for a quote without bending. Red layer CUT, blue
+  layer BEND. They use a 0.096 in bend deduction and a 0.035 in inside radius.
+  jack-label-full-size.pdf is the stick-on label for the jack plate.
+
+Buying list and assembly steps are in BUILD GUIDE.txt.
+Nothing here has been built yet. Have someone qualified check the design before use.
+
+WHAT ELSE IS HERE
+  3d-printed/step    editable STEP of each printed part
+  assembled-models   both enclosures, and each one alone, with simplified boards inside
+  board-models       detailed STEP models of the two circuit boards
+  design-source      text source of the 3D design

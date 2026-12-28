@@ -1,0 +1,138 @@
+BUILD GUIDE - SDR PRESELECTOR ENCLOSURES
+(text copy of the Build it tab)
+
+BEFORE YOU START
+- Choose one enclosure, or make both
+    Steps that start with Printed or Sheet belong to that one, so skip the other set.
+    The amounts to buy cover both. You need just one pair of boards.
+- Check the gap between your boards
+    Plug the small board onto the big one, fully down.
+    Measure between them beside the header. It should be about 11 mm.
+    If yours differs, buy spacers to match before you order or print.
+
+TOOLS
+  Calipers, 2 mm hex key, 1.5 mm hex key, 5.5 mm wrench, Soldering iron with an M3 insert tip, Scissors or craft knife, Small file
+
+WHAT TO BUY (amounts cover both enclosures)
+- 8 x M3 unthreaded round spacer, aluminum, 11 mm (such as Harwin R30-6201114)
+- 8 x M3 hex standoff, female-female, 12 mm, 5.5 mm across flats
+- 8 x M3 x 25 set screw (ISO 4026 or DIN 913)
+- 4 x M3 hex standoff, male-female, 25 mm, 6 mm stud, 5.5 mm across flats
+- 12 x M3 x 8 button head screw (ISO 7380)
+- 2 x M3 x 6 button head screw (ISO 7380)
+- 6 x M3 x 6 countersunk screw (ISO 10642)
+- 6 x M3 x 5.7 mm brass heat-set insert, about 4.6 mm outside
+- 6 x M3 x 4 mm brass heat-set insert, about 4.6 mm outside
+- 8 x stick-on rubber foot, 12 mm across, 5 mm high
+- 1 x 3 mm clear acrylic rod, cut 24 mm long
+- 6 x PEM SO-M3-12 standoff, pressed in by the shop
+- 2 x PEM S-M3-0 nut, pressed in by the shop
+- 1 x PETG filament - About 210 g. Two colors look best, but one spool is enough.
+- 1 x Printable polyester label sheet - For the sheet metal jack plate
+- 1 x Snap-in cable bushing for a 9.5 mm hole - For a panel 1.6 mm thick, on the sheet metal base
+- 1 x Medium-strength threadlocker - Holds the set screws in their standoffs
+- Clear glue - A drop, for the light pipe
+
+MAKING THE PARTS
+Parts: print_jack_plate, print_base_left, print_base_right, print_joiner, print_lid_left, print_lid_right
+  - Print the six parts
+      Print the jack plate first, and try it on the boards before you print the rest.
+      Every part fits a 200 × 200 mm bed, in the direction shown. The lids print upside down.
+Parts: sheet_base, sheet_jack_plate
+  - Order the base and jack plate
+      Upload each part's STEP file to SendCutSend. Choose 5052 aluminum, 0.063 in (1.6 mm) thick, with bending.
+      Add hardware: six SO-M3-12 standoffs in the base, standing up inside, and two S-M3-0 nuts on top of the jack plate's foot.
+      Leave these two bare, for a good ground.
+  - The shop bends them
+      Check the preview: the base has one bend, up. The jack plate has one, up from its foot.
+Parts: sheet_lid
+  - Order the lid
+      Same metal, with bending. Choose powder coat in any color.
+      It has no pressed-in hardware.
+  - The shop bends the lid
+      Check the preview: both long walls go down.
+  - The shop powder coats it
+Parts: jack_label
+  - Print and cut the label
+      Print the names on a weatherproof label sheet, at full size.
+      Cut out the outline and the holes with a sharp knife on a mat.
+
+PUTTING IT TOGETHER
+1. Printed: melt inserts into the joining plate
+     Use the six 4 mm inserts, in the flat side of the plate.
+     Press gently with a hot iron until each is flush, and let it cool.
+     The iron and brass stay hot, so don't touch them.
+2. Printed: push the base halves together
+     The tongues on the right half go into the grooves in the left half.
+     Lay the joining plate inside, across the seam, with its bosses up.
+3. Printed: screw the halves together
+     Six M3 × 6 countersunk screws, from below.
+     Start them all, then tighten with a 2 mm hex key.
+4. Printed: stick on four rubber feet
+5. Printed: melt inserts into the posts
+     Use the six 5.7 mm inserts, one in each post.
+     Stop when each is level with the top of its post, so the board sits flat.
+6. Printed: stack the two boards
+     Stand a loose spacer on each of the four holes under the small board.
+     Line up the 20-pin header, then press the small board straight down until all four spacers are trapped.
+7. Printed: make the four long studs, and drop them in
+     Put a drop of threadlocker in one end of each 12 mm standoff.
+     Turn an M3 × 25 set screw 5 mm into it with a 1.5 mm hex key, so 20 mm sticks out. Let it set.
+     Drop each one down through the small board, spacer and big board. Leave them loose for now.
+8. Printed: slip the jack plate on
+     Take any nuts and washers off the jacks first.
+     Guide all 13 jacks through together, names facing out.
+     If one jack binds, open that hole slightly instead of forcing it.
+9. Printed: lower the boards in
+     Lower the stack level. The jack plate drops in behind the rim at the right end, and USB-C lines up with its opening.
+     The studs should find the inserts.
+10. Printed: tighten the six standoffs
+     The two 25 mm standoffs go at the left end.
+     Start all six by hand, then snug each with a 5.5 mm wrench.
+     Hold the stack level, and stop as soon as it's firm: the boards can crack.
+11. Printed: fit the light pipe
+     Slide the acrylic rod in until it's level with the lid's top.
+     Hold it with a tiny drop of clear glue at the top.
+12. Printed: close the lid
+     If you power it from the 5 V header, bring that cable in first: see the last step.
+     Put the left half on first. The right half laps over it at the seam.
+     Fit six M3 × 8 button head screws, and stop when they're snug.
+13. Sheet: check the shop's pressed-in hardware
+     The base should arrive with six standoffs standing inside, and the jack plate with two nuts on top of its foot.
+     Try an M3 screw in each. File off any sharp edge.
+14. Sheet: stick the label on the jack plate
+     Wipe the outside face with alcohol.
+     Line the holes up from one end, and smooth it down.
+15. Sheet: stick on four rubber feet
+16. Sheet: stack the two boards
+     Stand a loose spacer on each of the four holes under the small board.
+     Line up the 20-pin header, then press the small board straight down until all four spacers are trapped.
+17. Sheet: make the four long studs, and drop them in
+     Put a drop of threadlocker in one end of each 12 mm standoff.
+     Turn an M3 × 25 set screw 5 mm into it with a 1.5 mm hex key, so 20 mm sticks out. Let it set.
+     Drop each one down through the small board, spacer and big board. Leave them loose for now.
+18. Sheet: slip the jack plate on
+     Take any nuts and washers off the jacks first.
+     Guide all 13 jacks through together, names facing out, and the plate's foot under the big board.
+     If one jack binds, open that hole slightly instead of forcing it.
+19. Sheet: lower the boards in
+     Set the stack down on the six standoffs, with the jack plate at the open end.
+     Make sure no loose screw is left on the metal floor.
+20. Sheet: screw the jack plate down
+     Two M3 × 6 button head screws, from below.
+     Leave them slightly loose until the next step is done.
+21. Sheet: tighten the six standoffs
+     The two 25 mm standoffs go at the left end.
+     Start all six by hand, then snug each with a 5.5 mm wrench.
+     Hold the stack level, and stop as soon as it's firm: the boards can crack.
+     Then tighten the two screws below.
+22. Sheet: close the lid
+     Snap the bushing into the left end's hole, even if you leave it empty.
+     Power coming from the 5 V header? Bring its cable in first: see the last step.
+     Scrape the coating off under one screw hole, inside, so the lid is grounded.
+     Fit six M3 × 8 button head screws.
+23. Power it from one source only
+     USB-C is the simple way: plug it in at the front left.
+     Or run a 5 V, 1.5 A supply through the hole at the left end to the 2-pin header beside USB-C. The square pad (pin 1) is +5 V. Reversed wires can destroy the boards, so check with a meter.
+     Never connect both at once.
+     Reach RESET and BOOT with a pen tip through the lid.
