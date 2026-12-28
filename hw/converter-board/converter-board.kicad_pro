@@ -172,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -287,14 +290,581 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "RF_50R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
-    "netclass_patterns": []
+    "net_colors": {},
+    "netclass_assignments": {},
+    "netclass_patterns": [
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/BANK_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/BANK_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/LIM_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/LIM_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/TEST_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/TEST_J"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VANT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF1A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF1B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF1_1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF1_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF1_3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF1_4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF1_5"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF1_6"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF2A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF2B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF2_1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF2_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF2_3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF2_4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF2_5"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF2_6"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3_10"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3_11"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3_4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3_6"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3_7"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3_8"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3_9"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3_T1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3_T3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF3_T5"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF4A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF4B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF4_1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF4_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF4_3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF4_M"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF5A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF5B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF5_M"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF6A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF6B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF6_M"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF7A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF7B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF7_M"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF8A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF8B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band-pass bank/VF8_M"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO1_AM"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO1_AMT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO1_AP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO1_RF"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO2_AM"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO2_AMT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO2_AP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO2_AUX"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO2_BM"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO2_BMT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO2_BP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Local oscillators LO1 and LO2 (LMX2572)/LO2_RF"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/IF1_A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/IF1_B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/IF1_C"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/IF1_D"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/IFA1_I"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/IFA1_O"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA1_AMP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA1_BYP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA1_I"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA1_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA1_O"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA1_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA2_AMP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA2_BYP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA2_I"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA2_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA2_O"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA2_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/LNA2_VB"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/MX1_IADJ"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/MX1_INN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/MX1_INP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/MX1_LO"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/MX1_O"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/MX1_RF"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/MX1_TN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Low-noise amplifiers, mixer 1 and first IF/MX1_TP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/AUX_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/AUX_J"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/IF2_F"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/IF2_G"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/IF2_H"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/IF2_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/IFA2_I"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/IFA2_O"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/IF_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/MX2_CT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/MX2_IADJ"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/MX2_INN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/MX2_INP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/MX2_LON"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/MX2_LOP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/MX2_ON"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/MX2_OP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/MX2_TN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/MX2_TO"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/MX2_TP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/OUT_ATT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/OUT_SEL"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/S1575_I"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/S1575_O"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/S433_I"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/S433_O"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/S915_I"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/S915_O"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Mixer 2, SAW bank and output/SAW_THRU"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "IF1_E"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "LPF_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "MX1_LO_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "MX2_LO_IN"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3A"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3_LO1"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3_LO2"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5VRF"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V_IN"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -311,7 +881,13 @@
     "bus_aliases": {},
     "legacy_lib_dir": "",
     "legacy_lib_list": [],
-    "top_level_sheets": []
+    "top_level_sheets": [
+      {
+        "filename": "converter-board.kicad_sch",
+        "name": "converter-board",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ]
   },
   "sheets": [],
   "text_variables": {},

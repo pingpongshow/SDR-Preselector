@@ -172,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -287,14 +290,617 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "RF_50R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
-    "netclass_patterns": []
+    "net_colors": {},
+    "netclass_assignments": {},
+    "netclass_patterns": [
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP1_A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP1_CH"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP1_FB"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP1_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP1_NF"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP1_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP2_A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP2_CH"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP2_FB"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP2_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP2_NF"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP2_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP_BYP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/AMP_SEL"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP1_N1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP1_N2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP1_N3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP1_N4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP1_NODE"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP1_P"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP1_S"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP1_W1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP1_W2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP1_W3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP1_W4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP2_N1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP2_N2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP2_N3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP2_N4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP2_NODE"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP2_P"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP2_S"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP2_W1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP2_W2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP2_W3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP2_W4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP_BYP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP_MID1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP_MID2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP_MID3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/HF amplifier and narrow tunable stage/NP_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/ANT_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/BANK_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F1A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F1B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F1_1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F1_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F2A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F2B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F2_1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F2_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F2_3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F2_4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F2_5"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F2_6"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F3A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F3B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F3_1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F3_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F3_3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F3_4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F3_5"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F3_6"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F4A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F4B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F4_1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F4_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F4_3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F4_4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F4_5"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F4_6"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F5A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F5B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F5_1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F5_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F5_3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F5_4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F5_5"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F5_6"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F6A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F6B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F6_1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F6_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F6_3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F6_4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F6_5"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F6_6"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F7A"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F7B"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F7_1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F7_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F7_3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F7_4"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F7_5"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F7_6"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/F8_BYPASS"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/LPF_1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/LPF_2"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/LPF_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Input protection and band filters/PROT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/HF_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/LO_AB"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/LO_EXT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/LO_EXT_J"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/LO_SEL"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_IADJ"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_INN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_INP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_LGND"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_LON"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_LOP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_ON"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_OP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_T1"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_T3"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_TN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_TO"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/MXH_TP"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/RTA_ATT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/RTA_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/RTB_ATT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/RTB_IN"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Output routes and mixer H/SHIFT_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Reference, clock generator and test source/EXTREF_AC"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Reference, clock generator and test source/EXTREF_J"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Reference, clock generator and test source/REF_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "/Reference, clock generator and test source/TEST_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "BANK_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "CHAIN_OUT"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "LO_REF"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "LO_SI"
+      },
+      {
+        "netclass": "RF_50R",
+        "pattern": "TEST_INJ"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3A"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5VRF"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/Controller, control lines and power/VBUS"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -311,7 +917,13 @@
     "bus_aliases": {},
     "legacy_lib_dir": "",
     "legacy_lib_list": [],
-    "top_level_sheets": []
+    "top_level_sheets": [
+      {
+        "filename": "hf-board.kicad_sch",
+        "name": "hf-board",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ]
   },
   "sheets": [],
   "text_variables": {},
